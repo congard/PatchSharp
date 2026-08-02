@@ -1,0 +1,41 @@
+# .NET
+bin/
+obj/
+
+# Rider
+.idea/
+*.DotSettings.user
+
+# Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.nuget/packages/
+**/packages/
+**/*.nuget/packages/
+
+# Test results
+TestResults/
+*.trx
+*.testresults
+
+# Coverlet
+**/coverage.cobertura.xml
+**/coverage.info
+**/coverage.opencover.xml
+**/coverage/
+**/Cobertura.coverage.xml
+**/*.coverage
+
+# Benchmark
+BenchmarkDotNet.Artifacts/
+
+# Others
+*.log
+*.tmp
+*.cache
+.DS_Store
